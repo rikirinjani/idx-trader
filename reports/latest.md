@@ -1,8 +1,8 @@
-# IDX Trading Bot Report — 2026-12-29_16-57-57
+# IDX Trading Bot Report — 2026-12-30_16-50-13
 
 ## EOD
-- Value: Rp101,243,943
-- Return: +1.24%
+- Value: Rp101,870,468
+- Return: +1.87%
 - Cash: Rp38,817,711
 - Holdings: 10
 - Total Trades: 18
